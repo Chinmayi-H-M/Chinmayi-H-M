@@ -10,7 +10,7 @@ Passionate about building modern web applications and solving real-world problem
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=24&pause=1000&color=6A5ACD&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;MERN+Stack+Learner;Open+Source+Contributor;Building+Impactful+Products;Always+Learning+New+Technologies"/>
 <br>
 
-<a href="https://chinmayi-h-m.github.io/Chinmayi-Portfolio/">
+<a href="https://chinmayi-portfolio-eta.vercel.app/">
 <img src="https://img.shields.io/badge/🌐 Portfolio-Live-blueviolet?style=for-the-badge"/>
 </a>
 
