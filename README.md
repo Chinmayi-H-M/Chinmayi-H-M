@@ -28,8 +28,7 @@ Passionate about building modern web applications and solving real-world problem
 ---
 # Quick Highlights
 
-* 🎓 Student & Aspiring Full Stack Developer
-* 🌱 Currently learning MERN Stack & n8n Automation
+* 🎓 Student & Aspiring FDE 
 * 💻 Open Source Contribution
 * 🎯 Goal: Build impactful real-world products
 
